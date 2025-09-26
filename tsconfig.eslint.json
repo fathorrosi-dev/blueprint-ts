@@ -1,0 +1,4 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src", ".vscode", ".github", "eslint.config.js", ".prettierrc.js", ".lintstagedrc.js"]
+}
